@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Pink background circle -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M54,0C24.2,0 0,24.2 0,54 0,83.8 24.2,108 54,108 83.8,108 108,83.8 108,54 108,24.2 83.8,0 54,0z" />
+
+    <!-- FL text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,38L68,38 68,46 40,46 40,38z M40,52L68,52 68,60 40,60 40,52z M40,66L68,66 68,74 40,74 40,66z" />
+
+</vector>
